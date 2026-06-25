@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менин Портфолиом</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="profile.jpg.png" alt="Логотип" class="profile-logo">
+            <span class="brand-name">Жумагүл</span>
+        </div>
+        <nav>
+            <a href="#about">Мен технология дүйнөсүнө жана заманбап веб-иштеп чыгууга (Web Development) абдан кызыгам.</a>
+            <a href="#skills">Көндүмдөр</a>
+            <a href="#portfolio">Иштерим</a>
+            <a href="#contact">Байланыш</a>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <h1>Салам, мен <span class="highlight">Жумагүл</span></h1>
+            <p>IT жана Информатика багытындагы адис. Заманбап, кооз жана функционалдуу веб-сайттарды түзөм.</p>
+            <a href="#portfolio" class="btn">Иштерди көрүү</a>
+        </div>
+    </section>
+
+    <section class="achievements-section">
+        <h2>🪙 Менин Жетишкендиктерим</h2>
+        <p class="achievements-subtitle">Сайт менен интерактивдүү иштешип, бардык медалдарды ачыңыз!</p>
+        <div class="achievements-container">
+            
+            <div class="achievement-card locked" id="ach-math">
+                <div class="badge-icon"><i class="fas fa-calculator"></i></div>
+                <h3>Математик</h3>
+                <p>Калькуляторду колдонуп, биринчи эсептөөнү аткарыңыз.</p>
+                <span class="status-label">Кулпуланган</span>
+            </div>
+
+            <div class="achievement-card locked" id="ach-riddle">
+                <div class="badge-icon"><i class="fas fa-brain"></i></div>
+                <h3>Акылман</h3>
+                <p>Табышмак оюнундагы бардык суроолорго туура жооп бериңиз.</p>
+                <span class="status-label">Кулпуланган</span>
+            </div>
+
+            <div class="achievement-card locked" id="ach-explorer">
+                <div class="badge-icon"><i class="fas fa-compass"></i></div>
+                <h3>Изилдөөчү</h3>
+                <p>Сайттагы бардык негизги баскычтарды басып чыгыңыз.</p>
+                <span class="status-label">Кулпуланган</span>
+            </div>
+<section class="skills-section">
+    <h2 class="section-title">Менин көндүмдөрүм</h2>
+    <div class="skills-grid">
+        <button class="skill-item" onclick="filterProjects('html')">HTML / CSS</button>
+        <button class="skill-item" onclick="filterProjects('js')">JavaScript</button>
+        <button class="skill-item" onclick="filterProjects('web')">Web Design</button>
+        <button class="skill-item" onclick="filterProjects('it')">IT Support</button>
+        <button class="skill-item" onclick="filterProjects('all')">Баары</button>
+    </div>
+</section>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <h2>Менин Долбоорлорум</h2>
+        <p class="achievements-subtitle">Папканы ачыңыз жана элементтердин чачылып учканын көрүңүз!</p>
+        
+        <div class="folder-tabs">
+            <button class="folder-btn" onclick="openFolder('calc-folder', 'numbers')">
+                <i class="fas fa-folder"></i> Калькулятор
+            </button>
+            <button class="folder-btn" onclick="openFolder('timer-folder', 'timer')">
+                <i class="fas fa-folder"></i> Секундомер
+            </button>
+            <button class="folder-btn" onclick="openFolder('car-folder', 'cars')">
+                <i class="fas fa-folder"></i> Автоунаа Салон
+            </button>
+            <button class="folder-btn" onclick="openFolder('kitchen-folder', 'kitchen')">
+                <i class="fas fa-folder"></i> Авган Ашканасы
+            </button>
+            <button class="folder-btn game-tab-btn" onclick="openFolder('game-folder', 'letters')">
+                <i class="fas fa-folder"></i> 🧩 Табышмак Оюн
+            </button>
+        </div>
+
+        <div class="folder-overlay-container">
+            
+            <div id="calc-folder" class="folder-fullscreen bg-calc">
+                <div class="scatter-container" id="scatter-calc"></div> <button class="close-folder-btn" onclick="closeFolder()"><i class="fas fa-times"></i> Артка кайттуу</button>
+                <div class="project-card animate-box">
+                    <div class="project-icon"><i class="fas fa-calculator"></i></div>
+                    <h3>Калькулятор</h3>
+                    <div class="calc-box">
+                        <input type="text" id="calc-display" readonly>
+                        <div class="calc-buttons">
+                            <button onclick="clearCalc()">C</button>
+                            <button onclick="pressNum('/')">/</button>
+                            <button onclick="pressNum('*')">*</button>
+                            <button onclick="pressNum('-')">-</button>
+                            <button onclick="pressNum('7')">7</button>
+                            <button onclick="pressNum('8')">8</button>
+                            <button onclick="pressNum('9')">9</button>
+                            <button onclick="pressNum('+')">+</button>
+                            <button onclick="pressNum('4')">4</button>
+                            <button onclick="pressNum('5')">5</button>
+                            <button onclick="pressNum('6')">6</button>
+                            <button onclick="calculate()" class="equal-btn">=</button>
+                            <button onclick="pressNum('1')">1</button>
+                            <button onclick="pressNum('2')">2</button>
+                            <button onclick="pressNum('3')">3</button>
+                            <button onclick="pressNum('0')">0</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="timer-folder" class="folder-fullscreen bg-timer">
+                <div class="scatter-container" id="scatter-timer"></div>
+                <button class="close-folder-btn" onclick="closeFolder()"><i class="fas fa-times"></i> Артка кайттуу</button>
+                <div class="project-card animate-box">
+                    <div class="project-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h3>Секундомер & Таймер</h3>
+                    <div class="timer-box">
+                        <div id="timer-display">00:00:00</div>
+                        <div class="timer-controls">
+                            <button onclick="startTimer()" class="start-btn">Старт</button>
+                            <button onclick="stopTimer()" class="stop-btn">Стоп</button>
+                            <button onclick="resetTimer()" class="reset-btn">Сброс</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="car-folder" class="folder-fullscreen bg-car">
+                <div class="scatter-container" id="scatter-car"></div> <button class="close-folder-btn" onclick="closeFolder()"><i class="fas fa-times"></i> Артка кайттуу</button>
+                <div class="project-card animate-box">
+                    <div class="project-icon"><i class="fas fa-car"></i></div>
+                    <h3>Автоунаа Салон</h3>
+                    <div class="car-box">
+                        <select id="car-select" onchange="updateCarPrice()">
+                            <option value="0">Унааны тандаңыз...</option>
+                            <option value="25000">Toyota Camry ($25,000)</option>
+                            <option value="45000">BMW X5 ($45,000)</option>
+                            <option value="35000">Mercedes-Benz E-Class ($35,000)</option>
+                        </select>
+                        <div id="car-price">Баасы: $0</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="kitchen-folder" class="folder-fullscreen bg-kitchen">
+                <div class="scatter-container" id="scatter-kitchen"></div>
+                <button class="close-folder-btn" onclick="closeFolder()"><i class="fas fa-times"></i> Артка кайттуу</button>
+                <div class="project-card animate-box">
+                    <div class="project-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Авган Ашканасы</h3>
+                    <div class="food-box">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Плов - 250 сом</li>
+                            <li><i class="fas fa-check"></i> Авган Мантысы - 280 сом</li>
+                            <li><i class="fas fa-check"></i> Шурпа  - 220 сом</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="game-folder" class="folder-fullscreen bg-game">
+                <div class="scatter-container" id="scatter-game"></div> <button class="close-folder-btn" onclick="closeFolder()"><i class="fas fa-times"></i> Артка кайттуу</button>
+                <div class="project-card game-card animate-box">
+                    <div class="project-icon"><i class="fas fa-puzzle-piece"></i></div>
+                    <h3>🧩 Табышмак Оюну</h3>
+                    
+                    <div class="game-container">
+                        <div class="riddle-box">
+                            <p id="riddleText">Жүктөлүүдө...</p>
+                        </div>
+                        <div id="answerBoxes" class="answer-boxes"></div>
+                        <div id="letters" class="letters-grid"></div>
+                        <div class="game-controls">
+                            <button onclick="removeLetter()" class="g-btn g-btn-delete">⌫ Өчүрүү</button>
+                            <button onclick="checkAnswer()" class="g-btn g-btn-check">✓ Текшерүү</button>
+                        </div>
+                        <p id="game-result"></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Байланыш</h2>
+        <div class="contact-container">
+            <div class="contact-item">
+                <i class="fas fa-phone-alt"></i>
+                <p>Телефон:</p>
+                <a href="tel:+996770141043">+996 (770) 14-10-43</a>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <p>Email:</p>
+                <a href="mailto:jumagul.suyundukova.350@gmail.com">jumagul.suyundukova.350@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Бардык укуктар корголгон. Жараткан: Жумагүл</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
